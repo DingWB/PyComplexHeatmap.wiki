@@ -5,4 +5,4 @@
 ![image](https://user-images.githubusercontent.com/25999997/225947371-1e1b7eb0-f469-4e5e-abcc-14effcf7b5c9.png)
 
 ### Other kwargs
-![image](https://user-images.githubusercontent.com/25999997/225956022-e3b6411c-b490-4dff-8fe4-726454ad2f5a.png)
+![image](https://user-images.githubusercontent.com/25999997/225956576-e67f4add-ec4a-4910-8e95-40130c185e75.png)
