@@ -1,7 +1,7 @@
 Welcome to the PyComplexHeatmap wiki!
 # Content
-## [Layout](../Layout/)
-## [Parameters](../Parameters/)
+## [Layout](wiki/Layout/)
+## [Parameters](wiki/Parameters/)
 
 
 
