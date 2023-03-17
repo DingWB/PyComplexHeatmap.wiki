@@ -1,6 +1,6 @@
 Welcome to the PyComplexHeatmap wiki!
 # Content
-## [Layout](..//Layout)
+## [Layout](../Layout/)
 ## [Parameters](../Parameters/)
 
 
