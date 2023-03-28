@@ -1,8 +1,8 @@
 ### Annotations
-![image](https://user-images.githubusercontent.com/25999997/225947280-57cbbdcc-f86d-4d10-94ea-54e952c6387c.png)
+![image](https://user-images.githubusercontent.com/25999997/228341416-ac29c05d-df38-40a2-ab46-e578c6fcf043.png)
 
 ### ClusterMapPlotter
-![image](https://user-images.githubusercontent.com/25999997/225947371-1e1b7eb0-f469-4e5e-abcc-14effcf7b5c9.png)
+![image](https://user-images.githubusercontent.com/25999997/228341465-f4ad1a8e-693a-41a1-b668-4ecda692f776.png)
 
 ### Other kwargs
 ![image](https://user-images.githubusercontent.com/25999997/225956852-a520e864-24cb-4164-8eda-20b8649c8720.png)
