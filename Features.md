@@ -1,5 +1,8 @@
 ![image](https://user-images.githubusercontent.com/25999997/229908672-964ccab7-61ec-44fa-95d1-0544164bfcf5.png)
 
+[![image][1]][1]
+
+
 |                           |PyComplexHeatmap                                                                        |matplotlib                                                                          |seaborn                                                                 |ComplexHeatmap                                                                          |
 |---------------------------|----------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 |Version                    |1.3.8                                                                                   |3.7.1                                                                               |0.12                                                                    |2.13.1                                                                                  |
@@ -19,3 +22,5 @@
 |Plot Annotations Separately|✓                                                                                       |×                                                                                   |×                                                                       |✓                                                                                       |
 |Rasterized                 |✓                                                                                       |custom function                                                                     |✓                                                                       |✓                                                                                       |
 |Label Annotations          |Automatically Distributed                                                               |×                                                                                   |×                                                                       |Manually Distributed                                                                    |
+
+ [1]: https://user-images.githubusercontent.com/4529399/229925483-83cd0133-3da0-499f-95c6-a45168896440.png
