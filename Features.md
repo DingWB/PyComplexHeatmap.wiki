@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/25999997/229908672-964ccab7-61ec-44fa-95d1-0544164bfcf5.png)
 
-[![image][1]][1]
+<a href="https://user-images.githubusercontent.com/4529399/229925483-83cd0133-3da0-499f-95c6-a45168896440.png" target="_blank"><img src="https://user-images.githubusercontent.com/4529399/229925483-83cd0133-3da0-499f-95c6-a45168896440.png" alt="features-figure-1"></a>
 
 
 |                           |PyComplexHeatmap                                                                        |matplotlib                                                                          |seaborn                                                                 |ComplexHeatmap                                                                          |
@@ -22,5 +22,3 @@
 |Plot Annotations Separately|✓                                                                                       |×                                                                                   |×                                                                       |✓                                                                                       |
 |Rasterized                 |✓                                                                                       |custom function                                                                     |✓                                                                       |✓                                                                                       |
 |Label Annotations          |Automatically Distributed                                                               |×                                                                                   |×                                                                       |Manually Distributed                                                                    |
-
- [1]: https://user-images.githubusercontent.com/4529399/229925483-83cd0133-3da0-499f-95c6-a45168896440.png
